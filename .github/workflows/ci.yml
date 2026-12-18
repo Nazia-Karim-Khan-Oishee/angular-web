@@ -59,7 +59,7 @@ jobs:
       # Secrets are unavailable to Dependabot and fork PRs, so the scan is skipped there.
       - name: SonarQube Cloud scan
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
 
       - name: Production build
         run: npm run build
